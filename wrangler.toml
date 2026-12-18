@@ -1,0 +1,16 @@
+name = "home-temperature-bot"
+main = "index.js"
+compatibility_date = "2026-10-18"
+
+[triggers]
+crons = ["*/5 * * * *", "* * * * *"]
+
+[[kv_namespaces]]
+binding = "HISTORY_KV"
+id = "f99a8d532da3413084e9692a24fa55af"
+
+[vars]
+TEMP_FILTER_MIN = "30"
+TEMP_EXTREME_MIN = "23"
+LOW_TEMP_ALERT_THRESHOLD = "10"
+OFFLINE_THRESHOLD_MIN = "20"

@@ -1,0 +1,14 @@
+# Секреты
+.env
+
+# Локальные данные
+history.json
+history.json.tmp
+
+# Зависимости
+node_modules/
+
+# Логи и мусор ОС/IDE
+*.log
+.DS_Store
+.idea/
